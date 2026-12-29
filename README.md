@@ -6,7 +6,7 @@
 
 Dollars keeps expenses, income, budgets, savings goals, investments and loans in one place. It opens in rupees, and accounts can use other currencies.
 
-![Entries, stats and accounts screens](docs/screenshots/01-overview.png)
+![Entries and stats screens](docs/screenshots/01-overview.png)
 
 *Every name, balance and payment in these pictures is made up.*
 
@@ -31,15 +31,20 @@ Dollars keeps expenses, income, budgets, savings goals, investments and loans in
 
 ### Plan ahead
 
-![Budgets and accounts](docs/screenshots/03-plan-and-accounts.png)
+![Budgets, and the biggest expenses first](docs/screenshots/03-plan-and-biggest.png)
 
 - Budgets that work out what is safe to spend each day.
 - Savings goals, salaries, and repeating payments that add themselves.
+
+### Everything you have and owe
+
+![Accounts and investments](docs/screenshots/04-accounts.png)
+
 - Bank, cash, investments (liquid and non-liquid), reimbursements with a collect-by date, and loans.
 
 ### You choose what it can use
 
-![Access and install screens](docs/screenshots/04-access-and-install.png)
+![Access and install screens](docs/screenshots/05-access-and-install.png)
 
 - It works fully by hand, with no access to anything.
 - In Claude, you can turn on bank alert emails, Google Drive backups and Google Pay history. Each one is asked for separately.
