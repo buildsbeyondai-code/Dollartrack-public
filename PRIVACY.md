@@ -27,4 +27,4 @@ The app loads its typeface from Google Fonts, so Google can see your IP address 
 
 ## This repository
 
-Every name, balance and payment in the screenshots is made up.
+Every name, balance and payment in the pictures is made up.
