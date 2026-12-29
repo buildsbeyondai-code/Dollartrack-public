@@ -27,6 +27,7 @@ Dollars keeps expenses, income, budgets, savings goals, investments and loans in
 - Daily, calendar, monthly and biggest-first views.
 - Stats by category and by #tag, compared with last month or last year.
 - Search everything, and hide all amounts with one tap.
+- Light and dark themes that follow your phone.
 
 ### Plan ahead
 
@@ -42,10 +43,6 @@ Dollars keeps expenses, income, budgets, savings goals, investments and loans in
 
 - It works fully by hand, with no access to anything.
 - In Claude, you can turn on bank alert emails, Google Drive backups and Google Pay history. Each one is asked for separately.
-
-### Light and dark
-
-![The same screens in dark mode](docs/screenshots/05-dark.png)
 
 ## Two versions
 
