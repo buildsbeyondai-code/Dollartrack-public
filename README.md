@@ -51,10 +51,10 @@
 
 <br>
 
-<p align="center"><img src="docs/accounts.webp" width="100%" alt="Everything you own and owe. All accounts, and investments split into liquid and non-liquid."></p>
+<p align="center"><img src="docs/accounts.webp" width="100%" alt="Everything you own and owe. All accounts, and investments split into liquid and illiquid assets."></p>
 
 - **The full picture.** Cash, banks, investments and loans, with a 12-month chart.
-- **Money you can reach.** Investments are split into liquid and non-liquid.
+- **Money you can reach.** Investments are split into Liquid Assets and Illiquid Assets.
 - **Money owed to you.** Reimbursements carry a date to collect them by.
 
 <br>
