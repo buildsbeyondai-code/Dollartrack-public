@@ -4,7 +4,7 @@
 
 <h3 align="center">Salary came in. Where did it go?</h3>
 
-<p align="center">Dollars is a money manager for iPhone. Use it in dollars, rupees, euros and more.<br><b>Works well in India, with Google Pay and Paytm.</b><br>It shows what you spent, what you can still spend today, and what you really own.</p>
+<p align="center">Dollars is a money manager for iPhone. Use it in dollars, rupees, euros and more.<br>It shows what you spent, what you can still spend today, and what you really own.</p>
 
 <p align="center"><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A"><img src="docs/contact.webp" width="300" alt="Email buildsbeyondai@gmail.com about Dollars"></a></p>
 
@@ -92,5 +92,7 @@ Dollars isn't on the App Store, and the source code is private. If you'd like to
 Every name, balance and payment in the pictures is made up. Read the [privacy policy](PRIVACY.md).
 
 <br>
+
+<p align="center"><b>Works well in India, with Google Pay and Paytm.</b></p>
 
 <p align="center"><sub>© 2026 buildsbeyondAI. All rights reserved. Google Pay, Google Drive and Gmail are trademarks of Google LLC, Paytm is a trademark of One97 Communications Limited, iPhone and Safari are trademarks of Apple Inc., and Claude is a trademark of Anthropic. Dollars is not affiliated with or endorsed by any of them.</sub></p>
