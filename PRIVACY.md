@@ -1,10 +1,12 @@
 # Privacy policy: Dollars
 
-_Last updated: 29 December 2026_
+_Last updated: 31 December 2026_
 
 ## What the developer receives
 
-Nothing. The app has no ads, analytics or tracking, and sends your entries to no server of the developer's.
+Nothing from the app. It has no ads, analytics or tracking, and sends your entries to no server of the developer's.
+
+If you email buildsbeyondai@gmail.com or leave a message on GitHub, the developer sees what you write there and your email address or GitHub name. Please don't send bank details, balances or passwords.
 
 ## Where your entries are kept
 

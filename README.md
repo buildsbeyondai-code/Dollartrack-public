@@ -6,7 +6,7 @@
 
 <p align="center">Dollars is a money manager for iPhone, built for how India pays: UPI, rupees, lakhs and all.<br>It shows what you spent, what you can still spend today, and what you really own.</p>
 
-<p align="center"><a href="https://github.com/buildsbeyondai-code/Dollartrack-public/issues/new?title=I%27m%20interested%20in%20Dollars&body=What%20would%20you%20like%3F%0A-%20%5B%20%5D%20Try%20Dollars%20on%20my%20iPhone%0A-%20%5B%20%5D%20Ask%20a%20question%0A-%20%5B%20%5D%20Suggest%20a%20feature%0A-%20%5B%20%5D%20Something%20else%0A%0ATell%20me%20a%20little%20more%3A%0A%0A%0A%28This%20page%20is%20public.%20Please%20don%27t%20share%20bank%20details%2C%20balances%2C%20passwords%20or%20phone%20numbers.%29"><img src="docs/contact.webp" width="300" alt="Get in touch about Dollars"></a></p>
+<p align="center"><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A"><img src="docs/contact.webp" width="300" alt="Email buildsbeyondai@gmail.com about Dollars"></a><br><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A">buildsbeyondai@gmail.com</a></p>
 
 <br>
 
@@ -81,9 +81,9 @@
 
 Dollars isn't on the App Store, and the source code is private. **If you'd like to try it, get in touch.** Say hello, ask a question, or tell me the one thing your current money app gets wrong.
 
-<p align="center"><a href="https://github.com/buildsbeyondai-code/Dollartrack-public/issues/new?title=I%27m%20interested%20in%20Dollars&body=What%20would%20you%20like%3F%0A-%20%5B%20%5D%20Try%20Dollars%20on%20my%20iPhone%0A-%20%5B%20%5D%20Ask%20a%20question%0A-%20%5B%20%5D%20Suggest%20a%20feature%0A-%20%5B%20%5D%20Something%20else%0A%0ATell%20me%20a%20little%20more%3A%0A%0A%0A%28This%20page%20is%20public.%20Please%20don%27t%20share%20bank%20details%2C%20balances%2C%20passwords%20or%20phone%20numbers.%29"><img src="docs/contact.webp" width="300" alt="Get in touch about Dollars"></a></p>
+<p align="center"><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A"><img src="docs/contact.webp" width="300" alt="Email buildsbeyondai@gmail.com about Dollars"></a><br><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A">buildsbeyondai@gmail.com</a></p>
 
-<p align="center"><sub>The button opens a short message on GitHub, which needs a free account. Messages there are public, so please leave out bank details, balances and phone numbers.</sub></p>
+<p align="center"><sub>Prefer GitHub? <a href="https://github.com/buildsbeyondai-code/Dollartrack-public/issues/new?title=I%27m%20interested%20in%20Dollars&body=What%20would%20you%20like%3F%0A-%20%5B%20%5D%20Try%20Dollars%20on%20my%20iPhone%0A-%20%5B%20%5D%20Ask%20a%20question%0A-%20%5B%20%5D%20Suggest%20a%20feature%0A-%20%5B%20%5D%20Something%20else%0A%0ATell%20me%20a%20little%20more%3A%0A%0A%0A%28This%20page%20is%20public.%20Please%20don%27t%20share%20bank%20details%2C%20balances%2C%20passwords%20or%20phone%20numbers.%29">Leave a message here</a>. Those are public, so please leave out bank details, balances and phone numbers.</sub></p>
 
 <br>
 
