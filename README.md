@@ -1,8 +1,24 @@
 <h1 align="center">Dollars</h1>
 
-<p align="center"><img src="docs/hero.webp" width="100%" alt="Dollars, a money manager for iPhone. A gold coin beside the Entries and Accounts screens."></p>
+<p align="center"><img src="docs/hero.webp" width="100%" alt="Dollars, a money manager for iPhone. A green rupee icon beside the Entries and Accounts screens."></p>
 
-<p align="center"><b>A money manager for iPhone.</b><br>Expenses, budgets, savings, investments and loans in one place, ready for rupees and UPI.</p>
+<h3 align="center">Salary came in. Where did it go?</h3>
+
+<p align="center">Dollars is a money manager for iPhone, built for how India pays: UPI, rupees, lakhs and all.<br>It shows what you spent, what you can still spend today, and what you really own.</p>
+
+<p align="center"><a href="https://github.com/buildsbeyondai-code/Dollartrack-public/issues/new?title=I%27m%20interested%20in%20Dollars&body=What%20would%20you%20like%3F%0A-%20%5B%20%5D%20Try%20Dollars%20on%20my%20iPhone%0A-%20%5B%20%5D%20Ask%20a%20question%0A-%20%5B%20%5D%20Suggest%20a%20feature%0A-%20%5B%20%5D%20Something%20else%0A%0ATell%20me%20a%20little%20more%3A%0A%0A%0A%28This%20page%20is%20public.%20Please%20don%27t%20share%20bank%20details%2C%20balances%2C%20passwords%20or%20phone%20numbers.%29"><img src="docs/contact.webp" width="300" alt="Get in touch about Dollars"></a></p>
+
+<br>
+
+## What it does for you
+
+| The problem | What Dollars does |
+|---|---|
+| UPI payments vanish into a long list | Groups them by category. Change a shop once and all its payments follow |
+| You find out you overspent at month end | Shows a safe amount to spend each day, from your own budget |
+| Money sits across banks, stocks, funds and loans | Puts all of it on one screen: what you have, and what you owe |
+| Typing everything in gets boring | The version in Claude can add payments from bank alert emails, if you allow it |
+| Finance apps want your data | No ads, no tracking, and nothing is sent to the developer |
 
 <br>
 
@@ -61,9 +77,15 @@
 | Backup file and CSV export | Yes | Yes |
 | Light and dark themes | Yes | Yes |
 
-## Availability
+## Want it on your iPhone?
 
-Dollars isn't available to download yet. This page shows what it does, and the source code is private. Questions are welcome under Issues, but please don't post your own financial details there.
+Dollars isn't on the App Store, and the source code is private. **If you'd like to try it, get in touch.** Say hello, ask a question, or tell me the one thing your current money app gets wrong.
+
+<p align="center"><a href="https://github.com/buildsbeyondai-code/Dollartrack-public/issues/new?title=I%27m%20interested%20in%20Dollars&body=What%20would%20you%20like%3F%0A-%20%5B%20%5D%20Try%20Dollars%20on%20my%20iPhone%0A-%20%5B%20%5D%20Ask%20a%20question%0A-%20%5B%20%5D%20Suggest%20a%20feature%0A-%20%5B%20%5D%20Something%20else%0A%0ATell%20me%20a%20little%20more%3A%0A%0A%0A%28This%20page%20is%20public.%20Please%20don%27t%20share%20bank%20details%2C%20balances%2C%20passwords%20or%20phone%20numbers.%29"><img src="docs/contact.webp" width="300" alt="Get in touch about Dollars"></a></p>
+
+<p align="center"><sub>The button opens a short message on GitHub, which needs a free account. Messages there are public, so please leave out bank details, balances and phone numbers.</sub></p>
+
+<br>
 
 Every name, balance and payment in the pictures is made up. Read the [privacy policy](PRIVACY.md).
 
