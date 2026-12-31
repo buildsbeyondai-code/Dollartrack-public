@@ -4,7 +4,7 @@
 
 <h3 align="center">Salary came in. Where did it go?</h3>
 
-<p align="center">Dollars is a money manager for iPhone. Use it in dollars, rupees, euros and more.<br>It shows what you spent, what you can still spend today, and what you really own.</p>
+<p align="center">Dollars is a money manager for iPhone. Use it in dollars, rupees, euros and more.<br><b>Works well in India, with Google Pay and Paytm.</b><br>It shows what you spent, what you can still spend today, and what you really own.</p>
 
 <p align="center"><a href="mailto:buildsbeyondai@gmail.com?subject=I%27m%20interested%20in%20Dollars&body=Hi%2C%20I%20saw%20Dollars%20on%20GitHub%20and%20I%27d%20like%20to%20know%20more.%0A%0A"><img src="docs/contact.webp" width="300" alt="Email buildsbeyondai@gmail.com about Dollars"></a></p>
 
@@ -18,6 +18,7 @@
 | You find out you overspent at month end | Shows a safe amount to spend each day, from your own budget |
 | Money sits across banks, stocks, funds and loans | Puts all of it on one screen: what you have, and what you owe |
 | Typing everything in gets boring | The version in Claude can add payments from bank alert emails, if you allow it |
+| Google Pay and Paytm payments never reach your budget | The version in Claude adds them from your own Google Pay export or Paytm statement, and skips ones already there |
 | Finance apps want your data | No ads, no tracking, and nothing is sent to the developer |
 
 <br>
@@ -63,7 +64,7 @@
 <p align="center"><img src="docs/access.webp" width="100%" alt="It only uses what you allow. The Access screen, and the install steps for iPhone."></p>
 
 - **Works with no access at all.** You can enter everything by hand.
-- **Asks one at a time.** In Claude, bank alert emails, Google Drive backups and Google Pay history each need your yes.
+- **Asks one at a time.** In Claude, bank alert emails, Google Drive backups, Google Pay history and Paytm statements each need your yes.
 
 <br>
 
@@ -92,4 +93,4 @@ Every name, balance and payment in the pictures is made up. Read the [privacy po
 
 <br>
 
-<p align="center"><sub>© 2026 buildsbeyondAI. All rights reserved. Google Pay, Google Drive and Gmail are trademarks of Google LLC, iPhone and Safari are trademarks of Apple Inc., and Claude is a trademark of Anthropic. Dollars is not affiliated with or endorsed by any of them.</sub></p>
+<p align="center"><sub>© 2026 buildsbeyondAI. All rights reserved. Google Pay, Google Drive and Gmail are trademarks of Google LLC, Paytm is a trademark of One97 Communications Limited, iPhone and Safari are trademarks of Apple Inc., and Claude is a trademark of Anthropic. Dollars is not affiliated with or endorsed by any of them.</sub></p>
