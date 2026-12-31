@@ -38,7 +38,7 @@
 
 - **Four ways to look.** By day, on a calendar, month by month, or biggest first.
 - **Honest comparisons.** This month is measured against last month up to the same day.
-- **Private in public.** One tap hides every amount.
+- **Private in public.** Hide every amount from the menu.
 - **A colour for every tab.** Dark by default, with a light theme if you prefer it.
 
 <br>
