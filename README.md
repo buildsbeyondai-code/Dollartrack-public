@@ -22,7 +22,7 @@
 
 <br>
 
-<p align="center"><img src="docs/demo.webp" width="100%" alt="Moving demo: a 420 rupee coffee is typed in, given a category and saved, then appears in the day, the calendar, the stats and the budget."></p>
+<p align="center"><img src="docs/demo.webp" width="100%" alt="Moving demo: a 420 rupee coffee is typed in and saved, then the totals count up, the bars fill and the accounts ring sweeps round."></p>
 
 <br>
 
@@ -39,6 +39,7 @@
 - **Four ways to look.** By day, on a calendar, month by month, or biggest first.
 - **Honest comparisons.** This month is measured against last month up to the same day.
 - **Private in public.** Hide every amount from the menu.
+- **Alive when you open it.** Totals count up, bars fill and the accounts ring sweeps round. It all stays still if your iPhone has Reduce Motion on.
 - **A colour for every tab.** Dark by default, with a light theme if you prefer it.
 
 <br>
