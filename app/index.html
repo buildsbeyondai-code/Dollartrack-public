@@ -83,7 +83,6 @@ const say = r => {
 };
 $('f').onsubmit = async e => { e.preventDefault(); $('b').disabled = true; $('msg').textContent = 'Opening…'; const c = clean($('c').value), r = await enter(c); if (!r) return; say(r); if (r === 'wrong' && c.length < 16) $('msg').textContent = c ? `The code has 16 letters and numbers. You entered ${c.length}.` : 'Enter the code you were sent.' };
 $('v').onclick = () => { const c = clean(phone.paste()); if (c.length === 16) { $('c').value = dash(c); $('f').requestSubmit() } else $('msg').textContent = 'No code found. Open the message you were sent, copy all of it, then come back and tap Paste code.' };
-$('c').oninput = e => { const c = clean($('c').value); if (!e.isComposing && c.length === 16 && $('c').value !== dash(c)) $('c').value = dash(c) };
 $('s').onclick = async () => {
   const f = new File([JSON.stringify({ app: 'hisaab', docs: JSON.parse(mem.get('hisaab-pending') || '{}') })], 'dollars-backup.json', { type: 'application/json' });
   try { if (navigator.canShare?.({ files: [f] })) return await navigator.share({ files: [f] }) } catch (e) { if (e.name === 'AbortError') return }
