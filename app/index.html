@@ -16,7 +16,7 @@
 body{margin:0;min-height:100vh;min-height:100dvh;background:radial-gradient(80% 45% at 50% 18%,#ffffff1c,#fff0),linear-gradient(#182a36,#101d26);color:#fff;font:17px/1.45 system-ui,-apple-system,sans-serif;padding:calc(12vh + env(safe-area-inset-top,0px)) 24px 32px}
 main{max-width:400px;margin:auto}img{width:112px;border-radius:26px;box-shadow:0 14px 30px #0007;display:block}h1{font-size:34px;line-height:1.15;margin:24px 0 8px}p{margin:0 0 18px;color:#c2dbe6}
 label{display:block;font-weight:600;margin-bottom:6px}input{width:100%;height:54px;border-radius:14px;border:1px solid #ffffff2e;background:#0d1319;color:#fff;font:600 19px ui-monospace,Menlo,monospace;letter-spacing:.04em;padding:0 14px;text-transform:uppercase}
-button{width:100%;height:54px;margin-top:12px;border:0;border-radius:14px;background:#d42a75;color:#fff;font:700 18px system-ui,sans-serif}button:disabled{opacity:.6}:focus-visible{outline:3px solid #7dbcff;outline-offset:2px}
+button{width:100%;height:54px;margin-top:12px;border:0;border-radius:14px;background:#d42a75;color:#fff;font:700 18px system-ui,sans-serif}.q{background:#ffffff1f}button:disabled{opacity:.6}:focus-visible{outline:3px solid #7dbcff;outline-offset:2px}
 ol{margin:0 0 20px;padding:0;list-style:none}li{display:flex;gap:12px;align-items:center;margin:0 0 10px;color:#c2dbe6}li b{flex:none;width:30px;height:30px;border-radius:50%;background:#ffffff1f;color:#fff;display:grid;place-items:center;font-size:16px}li:first-child{color:#fff;font-weight:600}#msg{color:#ffb3d2;min-height:26px;margin:12px 0 0}@media(max-height:680px){body{padding-top:calc(20px + env(safe-area-inset-top,0px))}img{width:64px;border-radius:15px}h1{font-size:28px;margin:14px 0 4px}p{margin-bottom:12px}ol{margin-bottom:12px}li{margin-bottom:7px}}a{color:#a5d4ff}[hidden]{display:none}
 </style>
 </head>
@@ -25,8 +25,9 @@ ol{margin:0 0 20px;padding:0;list-style:none}li{display:flex;gap:12px;align-item
 <img src="icon-180.png" alt="">
 <h1 id="h">Enter your code</h1>
 <p id="t">Dollars opens with the personal code you were sent. You only need it once on this phone.</p>
-<ol id="steps" hidden><li><b>1</b>Enter the code you were sent</li><li><b>2</b>Type what you have in cash and in the bank</li><li><b>3</b>Tap + to add your first expense</li></ol>
+<ol id="steps" hidden><li><b>1</b>Copy the message with your code, then tap Paste code</li><li><b>2</b>Type what you have in cash and in the bank</li><li><b>3</b>Tap + to add your first expense</li></ol>
 <form id="f"><label for="c">Code</label><input id="c" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"><button id="b">Open Dollars</button></form>
+<button id="v" class="q" hidden>Paste code</button>
 <button id="s" hidden>Save my entries</button>
 <p id="msg" role="status"></p>
 <p>No code? Ask at <a href="mailto:buildsbeyondai@gmail.com?subject=Dollars%20code">buildsbeyondai@gmail.com</a></p>
@@ -81,7 +82,8 @@ const say = r => {
   $('msg').textContent = r === 'wrong' ? 'That code isn’t right. Check each letter and number.' : r === 'old' ? 'This phone’s web software is old. In the Play Store, update Chrome and Android System WebView, then open Dollars again.' : r === 'offline' ? 'Connect to the internet to open Dollars the first time.' : '';
 };
 $('f').onsubmit = async e => { e.preventDefault(); $('b').disabled = true; $('msg').textContent = 'Opening…'; const c = clean($('c').value), r = await enter(c); if (!r) return; say(r); if (r === 'wrong' && c.length < 16) $('msg').textContent = c ? `The code has 16 letters and numbers. You entered ${c.length}.` : 'Enter the code you were sent.' };
-$('c').oninput = () => { const c = clean($('c').value); if (c.length === 16 && $('c').value !== dash(c)) $('c').value = dash(c) };
+$('v').onclick = () => { const c = clean(phone.paste()); if (c.length === 16) { $('c').value = dash(c); $('f').requestSubmit() } else $('msg').textContent = 'No code found. Open the message you were sent, copy all of it, then come back and tap Paste code.' };
+$('c').oninput = e => { const c = clean($('c').value); if (!e.isComposing && c.length === 16 && $('c').value !== dash(c)) $('c').value = dash(c) };
 $('s').onclick = async () => {
   const f = new File([JSON.stringify({ app: 'hisaab', docs: JSON.parse(mem.get('hisaab-pending') || '{}') })], 'dollars-backup.json', { type: 'application/json' });
   try { if (navigator.canShare?.({ files: [f] })) return await navigator.share({ files: [f] }) } catch (e) { if (e.name === 'AbortError') return }
@@ -89,7 +91,7 @@ $('s').onclick = async () => {
 };
 const code = clean(decodeURIComponent(location.hash.slice(1))) || mem.get('dollars-code');
 if (code) enter(code).then(r => r && say(r)); else {
-  if (phone) { $('h').textContent = 'Set up Dollars'; $('t').textContent = 'You do this only once on this phone.'; $('steps').hidden = false }
+  if (phone) { $('h').textContent = 'Set up Dollars'; $('t').textContent = 'You do this only once on this phone.'; $('steps').hidden = false; if (phone.paste) { $('f').before($('v'), $('msg')); $('v').hidden = false; $('v').className = ''; $('b').className = 'q'; document.querySelector('label').textContent = 'Or type the code' } }
   say(CSS.supports('color', 'light-dark(#000, #fff)') ? '' : 'old');
 }
 })();
