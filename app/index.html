@@ -53,6 +53,7 @@ if (phone) {
 }
 function start(html, name, code) {
   window.DOLLARS_OWNER = name; window.DOLLARS_CODE = dash(code);
+  if (phone) html = html.replace('<html ', '<html class="android" ');
   document.open(); document.write(html); document.close();
 }
 // Returns nothing when the app has opened, or what went wrong

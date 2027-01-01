@@ -1,5 +1,5 @@
 // Newest version when online, the saved copy when offline
-const C = 'dollars-45fbbf7c13', F = ['./', 'app.bin', 'icon-180.png'];
+const C = 'dollars-e5cc28806b', F = ['./', 'app.bin', 'icon-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('dollars-') && x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
