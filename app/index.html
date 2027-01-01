@@ -26,7 +26,7 @@ ol{margin:0 0 20px;padding:0;list-style:none}li{display:flex;gap:12px;align-item
 <h1 id="h">Enter your code</h1>
 <p id="t">Dollars opens with the personal code you were sent. You only need it once on this phone.</p>
 <ol id="steps" hidden><li><b>1</b>Enter the code you were sent</li><li><b>2</b>Type what you have in cash and in the bank</li><li><b>3</b>Tap + to add your first expense</li></ol>
-<form id="f"><label for="c">Code</label><input id="c" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" maxlength="24"><button id="b">Open Dollars</button></form>
+<form id="f"><label for="c">Code</label><input id="c" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"><button id="b">Open Dollars</button></form>
 <button id="s" hidden>Save my entries</button>
 <p id="msg" role="status"></p>
 <p>No code? Ask at <a href="mailto:buildsbeyondai@gmail.com?subject=Dollars%20code">buildsbeyondai@gmail.com</a></p>
@@ -34,7 +34,8 @@ ol{margin:0 0 20px;padding:0;list-style:none}li{display:flex;gap:12px;align-item
 <script>
 (() => {
 const $ = i => document.getElementById(i), mem = { get: k => { try { return localStorage.getItem(k) } catch { return null } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch {} } };
-const clean = s => (s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''), dash = c => c.match(/.{1,4}/g).join('-'), hex = b => [...b].map(x => x.toString(16).padStart(2, '0')).join('');
+// A whole pasted message works too: the code is picked out of it
+const clean = s => { s = (s || '').toUpperCase(); return (s.match(/\b[A-Z0-9]{4}(-[A-Z0-9]{4}){3}\b/)?.[0] || s).replace(/[^A-Z0-9]/g, '') }, dash = c => c.match(/.{1,4}/g).join('-'), hex = b => [...b].map(x => x.toString(16).padStart(2, '0')).join('');
 const open_ = async (key, data) => new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: data.slice(0, 12) }, await crypto.subtle.importKey('raw', key, 'AES-GCM', false, ['decrypt']), data.slice(12)));
 const text = b => new TextDecoder().decode(b);
 async function derive(code) {
@@ -78,7 +79,8 @@ const say = r => {
   if (r === 'off') { $('h').textContent = 'This code was switched off'; $('t').textContent = 'Your entries are still on this phone. Save them to a file, or enter a new code to carry on.'; $('s').hidden = !mem.get('hisaab-pending') }
   $('msg').textContent = r === 'wrong' ? 'That code isn’t right. Check each letter and number.' : r === 'old' ? 'This phone’s web software is old. In the Play Store, update Chrome and Android System WebView, then open Dollars again.' : r === 'offline' ? 'Connect to the internet to open Dollars the first time.' : '';
 };
-$('f').onsubmit = async e => { e.preventDefault(); $('b').disabled = true; $('msg').textContent = 'Opening…'; const c = clean($('c').value), r = await enter(c); if (r) say(r) };
+$('f').onsubmit = async e => { e.preventDefault(); $('b').disabled = true; $('msg').textContent = 'Opening…'; const c = clean($('c').value), r = await enter(c); if (!r) return; say(r); if (r === 'wrong' && c.length < 16) $('msg').textContent = c ? `The code has 16 letters and numbers. You entered ${c.length}.` : 'Enter the code you were sent.' };
+$('c').oninput = () => { const c = clean($('c').value); if (c.length === 16 && $('c').value !== dash(c)) $('c').value = dash(c) };
 $('s').onclick = async () => {
   const f = new File([JSON.stringify({ app: 'hisaab', docs: JSON.parse(mem.get('hisaab-pending') || '{}') })], 'dollars-backup.json', { type: 'application/json' });
   try { if (navigator.canShare?.({ files: [f] })) return await navigator.share({ files: [f] }) } catch (e) { if (e.name === 'AbortError') return }
